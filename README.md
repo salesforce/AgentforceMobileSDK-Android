@@ -141,10 +141,10 @@ Add the following to your module's `build.gradle.kts`:
 ```kotlin
 dependencies {
    // Agentforce SDK Dependencies
-   api("com.salesforce.android.agentforcesdk:agentforce-sdk:264.1.0")
+   api("com.salesforce.android.agentforcesdk:agentforce-sdk:264.2.0")
 
    // Voice support (optional) — includes Agentforce Voice native libs
-   api("com.salesforce.android.agentforcesdk:agentforce-sdk-voice:264.1.0")
+   api("com.salesforce.android.agentforcesdk:agentforce-sdk-voice:264.2.0")
 }
 ```
 
